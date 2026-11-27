@@ -3,7 +3,7 @@
 - Chat messages use the default v14 type (fixes invalid type error with dnd5e and core)
 
 ## Version 0.5.0
-- Chat messages use the default v14 type (fixes invalid type error with dnd5e and core)
+- Dice roller chat button uses a Font Awesome icon and sits first in the chat mode group
 
 ## Version 0.4.8
 - Chat message type uses ChatMessage.TYPES (fixes type 0 validation error on v14)
