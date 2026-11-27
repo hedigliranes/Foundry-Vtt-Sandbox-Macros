@@ -1,4 +1,8 @@
 # FUx Dice Roller Change Log
+## Version 0.4.8
+- Chat message type uses ChatMessage.TYPES (fixes type 0 validation error on v14)
+- Larger dice roller icon in chat controls
+
 ## Version 0.4.7
 - Fixed CHAT_MESSAGE_TYPES error on Foundry v14 (now CHAT_MESSAGE_STYLES)
 - Dice roller button moved next to "Public as User" so players can see it
